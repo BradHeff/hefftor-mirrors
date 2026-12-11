@@ -3,3 +3,5 @@
 # Server layout: https://repo.hefftorlinux.com/<repo>/x86_64/
 #######################################################
 Server = https://repo.hefftorlinux.com/$repo/$arch
+# Fallback while the new host is being set up (serves hefftor-repo and hefftor-apps-repo only)
+Server = https://bradheff.github.io/$repo/$arch
