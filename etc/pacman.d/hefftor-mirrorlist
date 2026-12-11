@@ -1,3 +1,5 @@
 #######################################################
-Server = http://dark.seedhost.eu/pheonix/Repo/$repo/$arch
-Server = https://bradheff.github.io/$repo/$arch
+# HefftorLinux package repositories
+# Server layout: https://repo.hefftorlinux.com/<repo>/x86_64/
+#######################################################
+Server = https://repo.hefftorlinux.com/$repo/$arch
